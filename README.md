@@ -8,6 +8,10 @@ I work at the point where fleet operations meets machine learning.
 
 I build tools that turn the data a fleet already has into decisions a shop or dispatcher can act on this week.
 
-- [fleet-maintenance-fuel-predictor](https://github.com/dondavidlawrence/fleet-maintenance-fuel-predictor): a weekly breakdown-risk list and fuel over-spend report (demo on simulated data, real EIA diesel prices).
+### Featured projects
+
+- **Review First:** Prioritizes simulated dashcam events for human review; the reviewer makes any coaching decision. [Try the demo](https://donalddlawrence.com/review-first-demo.html) · [Source](https://github.com/dondavidlawrence/review-first)
+- **Fleet Maintenance & Fuel Predictor:** Flags weekly inspection priorities and fuel overspend using simulated fleet records and real EIA diesel prices. [Try the demo](https://donalddlawrence.com/fleet-maintenance.html) · [Source](https://github.com/dondavidlawrence/fleet-maintenance-fuel-predictor)
+- **Carrier Safety Lookup:** Compares fictional carrier records for due diligence. Not a live lookup or DOT safety rating. [Try the demo](https://donalddlawrence.com/carrier-safety-demo.html) · [Source](https://github.com/dondavidlawrence/carrier-safety-lookup)
 
 Open to director-level transportation and logistics roles. Let's connect on [LinkedIn](https://www.linkedin.com/in/donald-d-lawrence).
