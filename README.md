@@ -1,6 +1,8 @@
 ## Hi, I'm Don Lawrence
 
-I work at the point where fleet operations meets machine learning.
+I work in transportation and fleet operations, with motor-carrier P&L ownership, driver development, DOT/FMCSA safety compliance, and dedicated healthcare cold-chain logistics experience. I build applied machine learning tools for fleet safety and performance.
+
+[View my transportation leadership portfolio and live demos](https://donalddlawrence.com/).
 
 - Founded and ran Lawrence Family Transportation (2016 to 2023), including its maintenance and fuel program, owner-operator recruiting and settlements.
 - Lead Driver Trainer today, with 100+ new drivers trained.
